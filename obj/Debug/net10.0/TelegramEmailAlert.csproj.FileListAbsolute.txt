@@ -19,4 +19,4 @@ C:\Users\nguye\OneDrive\Documents\worklil\chatbot\TelegramEmailAlert\obj\Debug\n
 C:\Users\nguye\OneDrive\Documents\worklil\chatbot\TelegramEmailAlert\obj\Debug\net10.0\TelegramEmailAlert.pdb
 C:\Users\nguye\OneDrive\Documents\worklil\chatbot\TelegramEmailAlert\obj\Debug\net10.0\TelegramEmailAlert.genruntimeconfig.cache
 C:\Users\nguye\OneDrive\Documents\worklil\chatbot\TelegramEmailAlert\obj\Debug\net10.0\ref\TelegramEmailAlert.dll
-C:\Users\nguye\OneDrive\Documents\worklil\chatbot\TelegramEmailAlert\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\nguye\OneDrive\Documents\worklil\chatbot\TelegramEmailAlert\obj\Debug\net10.0\TelegramEmailAlert.sourcelink.json

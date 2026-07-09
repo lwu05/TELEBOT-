@@ -8,8 +8,7 @@
     ".NETCoreApp,Version=v10.0": {
       "TelegramEmailAlert/1.0.0": {
         "dependencies": {
-          "MailKit": "4.16.0",
-          "Newtonsoft.Json": "13.0.4"
+          "MailKit": "4.16.0"
         },
         "runtime": {
           "TelegramEmailAlert.dll": {}
@@ -43,14 +42,6 @@
           "lib/net10.0/MimeKit.dll": {
             "assemblyVersion": "4.16.0.0",
             "fileVersion": "4.16.0.0"
-          }
-        }
-      },
-      "Newtonsoft.Json/13.0.4": {
-        "runtime": {
-          "lib/net6.0/Newtonsoft.Json.dll": {
-            "assemblyVersion": "13.0.0.0",
-            "fileVersion": "13.0.4.30916"
           }
         }
       },
@@ -98,13 +89,6 @@
       "sha512": "sha512-X0LFxeM4gPRIhODyY/HYS9b+zRZ7y//v59rFzgS6wLxcPuZThnMtNZHtrr0fjLyRRkg3gqJBtvW36XfUzZ7Djw==",
       "path": "mimekit/4.16.0",
       "hashPath": "mimekit.4.16.0.nupkg.sha512"
-    },
-    "Newtonsoft.Json/13.0.4": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-pdgNNMai3zv51W5aq268sujXUyx7SNdE2bj1wZcWjAQrKMFZV260lbqYop1d2GM67JI1huLRwxo9ZqnfF/lC6A==",
-      "path": "newtonsoft.json/13.0.4",
-      "hashPath": "newtonsoft.json.13.0.4.nupkg.sha512"
     },
     "System.Security.Cryptography.Pkcs/10.0.0": {
       "type": "package",

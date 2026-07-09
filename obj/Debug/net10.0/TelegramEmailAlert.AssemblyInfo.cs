@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TelegramEmailAlert")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3264db0aebf4d3482e0fd83b906f4b71cd75f31f")]
 [assembly: System.Reflection.AssemblyProductAttribute("TelegramEmailAlert")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TelegramEmailAlert")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
